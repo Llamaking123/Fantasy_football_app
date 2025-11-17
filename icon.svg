@@ -1,0 +1,20 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hero Land Icon - Sword and Shield -->
+  <rect width="128" height="128" fill="#1a1a1a"/>
+
+  <!-- Shield -->
+  <path d="M 64 20 L 45 25 L 40 45 L 40 70 Q 40 90 64 100 Q 88 90 88 70 L 88 45 L 83 25 Z"
+        fill="#4a4a4a" stroke="#8a8a8a" stroke-width="2"/>
+
+  <!-- Shield emblem -->
+  <circle cx="64" cy="55" r="15" fill="#8b0000" opacity="0.8"/>
+
+  <!-- Sword -->
+  <rect x="60" y="10" width="8" height="70" fill="#c0c0c0" stroke="#606060" stroke-width="1"/>
+  <rect x="50" y="75" width="28" height="6" fill="#8b4513" stroke="#654321" stroke-width="1"/>
+  <polygon points="64,10 58,5 70,5" fill="#c0c0c0" stroke="#606060" stroke-width="1"/>
+
+  <!-- Text -->
+  <text x="64" y="115" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+        text-anchor="middle" fill="#8b0000">HERO LAND</text>
+</svg>

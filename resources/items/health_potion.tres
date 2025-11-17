@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/item_data.gd" id="1_1"]
+
+[resource]
+script = ExtResource("1_1")
+item_id = "health_potion_small"
+item_name = "Health Potion"
+description = "Restores 50 health points"
+icon_path = ""
+item_type = 2
+rarity = 0
+value = 25
+max_stack = 10
+is_tradeable = true
+is_droppable = true
+stat_bonuses = {}
+damage = 0.0
+defense = 0.0
+required_level = 1
+heal_amount = 50.0
+stamina_restore = 0.0
+buff_effects = []
+weapon_type = 0
+attack_speed = 1.0
+attack_range = 50.0
+armor_slot = 1

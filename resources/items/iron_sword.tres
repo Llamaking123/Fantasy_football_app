@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/item_data.gd" id="1_1"]
+
+[resource]
+script = ExtResource("1_1")
+item_id = "iron_sword"
+item_name = "Iron Sword"
+description = "A sturdy iron blade. Good for basic combat."
+icon_path = ""
+item_type = 0
+rarity = 0
+value = 100
+max_stack = 1
+is_tradeable = true
+is_droppable = true
+stat_bonuses = {
+"strength": 5
+}
+damage = 15.0
+defense = 0.0
+required_level = 1
+heal_amount = 0.0
+stamina_restore = 0.0
+buff_effects = []
+weapon_type = 0
+attack_speed = 1.0
+attack_range = 60.0
+armor_slot = 1
